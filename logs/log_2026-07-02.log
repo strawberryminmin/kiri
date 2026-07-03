@@ -1,0 +1,538 @@
+2026-07-02 12:54:00,748 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 12:54:00,749 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 12:54:22,259 -INFO -127.0.0.1 - - [02/Jul/2026 12:54:22] "GET / HTTP/1.1" 200 -
+2026-07-02 13:34:50,383 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 13:34:50,384 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 13:35:47,991 -ERROR -Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\jasmi\Desktop\lastmodel\app\application.py", line 54, in index
+    return render_template("index.html",messages=session.get("messages",[]))
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\flask\templating.py", line 66, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\flask\templating.py", line 100, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2026-07-02 13:35:48,168 -INFO -127.0.0.1 - - [02/Jul/2026 13:35:48] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-07-02 13:46:55,254 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 13:46:55,255 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 13:48:08,808 -INFO -127.0.0.1 - - [02/Jul/2026 13:48:08] "GET / HTTP/1.1" 200 -
+2026-07-02 13:48:11,185 -INFO -127.0.0.1 - - [02/Jul/2026 13:48:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-02 13:48:52,713 -INFO -127.0.0.1 - - [02/Jul/2026 13:48:52] "[32mGET /clear HTTP/1.1[0m" 302 -
+2026-07-02 13:48:52,737 -INFO -127.0.0.1 - - [02/Jul/2026 13:48:52] "GET / HTTP/1.1" 200 -
+2026-07-02 13:48:54,192 -INFO -127.0.0.1 - - [02/Jul/2026 13:48:54] "[32mGET /clear HTTP/1.1[0m" 302 -
+2026-07-02 13:48:54,229 -INFO -127.0.0.1 - - [02/Jul/2026 13:48:54] "GET / HTTP/1.1" 200 -
+2026-07-02 13:48:58,204 -INFO -Loading vectorestore for context
+2026-07-02 13:48:58,225 -INFO -Loading embedding model...
+2026-07-02 13:49:21,468 -INFO -Loading vectorestore for context
+2026-07-02 13:49:21,481 -INFO -Loading embedding model...
+2026-07-02 13:49:44,624 -INFO -Use pytorch device_name: cpu
+2026-07-02 13:49:44,624 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 13:49:44,625 -INFO -Use pytorch device_name: cpu
+2026-07-02 13:49:44,625 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 13:49:56,526 -INFO -HuggingFace embedding model load successfully
+2026-07-02 13:49:56,526 -INFO -Loading existing vector store
+2026-07-02 13:49:56,571 -INFO -Loading faiss with AVX2 support.
+2026-07-02 13:49:56,572 -INFO -Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-07-02 13:49:56,572 -INFO -Loading faiss.
+2026-07-02 13:50:01,678 -INFO -Successfully loaded faiss.
+2026-07-02 13:50:03,142 -INFO -loading llm from groq
+2026-07-02 13:50:03,495 -ERROR -failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10
+2026-07-02 13:50:03,495 -ERROR -failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11
+2026-07-02 13:50:03,496 -ERROR -failed to make QA chain | Error: failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11File: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 30
+2026-07-02 13:50:03,526 -INFO -127.0.0.1 - - [02/Jul/2026 13:50:03] "POST / HTTP/1.1" 200 -
+2026-07-02 13:50:13,898 -INFO -loaded llm successfully from groq
+2026-07-02 13:50:13,900 -INFO -Successfully created the QA chain
+2026-07-02 13:50:15,126 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-02 13:50:15,176 -INFO -127.0.0.1 - - [02/Jul/2026 13:50:15] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-07-02 18:02:40,262 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 18:02:40,262 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 18:04:15,859 -INFO -127.0.0.1 - - [02/Jul/2026 18:04:15] "GET / HTTP/1.1" 200 -
+2026-07-02 18:04:16,698 -INFO -127.0.0.1 - - [02/Jul/2026 18:04:16] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-02 18:04:54,211 -INFO -Loading vectorestore for context
+2026-07-02 18:04:54,211 -INFO -Loading embedding model...
+2026-07-02 18:05:00,203 -INFO -Loading vectorestore for context
+2026-07-02 18:05:00,203 -INFO -Loading embedding model...
+2026-07-02 18:05:34,428 -INFO -Use pytorch device_name: cpu
+2026-07-02 18:05:34,429 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 18:05:34,430 -INFO -Use pytorch device_name: cpu
+2026-07-02 18:05:34,431 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 18:05:40,725 -INFO -HuggingFace embedding model load successfully
+2026-07-02 18:05:40,725 -INFO -Loading existing vector store
+2026-07-02 18:05:40,773 -INFO -Loading faiss with AVX2 support.
+2026-07-02 18:05:40,773 -INFO -Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-07-02 18:05:40,773 -INFO -Loading faiss.
+2026-07-02 18:05:40,792 -ERROR -failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10
+2026-07-02 18:05:40,792 -ERROR -failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11
+2026-07-02 18:05:40,792 -ERROR -failed to make QA chain | Error: failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11File: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 30
+2026-07-02 18:05:40,833 -INFO -127.0.0.1 - - [02/Jul/2026 18:05:40] "POST / HTTP/1.1" 200 -
+2026-07-02 18:05:41,392 -INFO -Successfully loaded faiss.
+2026-07-02 18:05:41,660 -INFO -loading llm from groq
+2026-07-02 18:05:45,905 -INFO -loaded llm successfully from groq
+2026-07-02 18:05:45,908 -INFO -Successfully created the QA chain
+2026-07-02 18:05:47,150 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-02 18:05:47,193 -INFO -127.0.0.1 - - [02/Jul/2026 18:05:47] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-07-02 18:05:47,220 -INFO -127.0.0.1 - - [02/Jul/2026 18:05:47] "GET / HTTP/1.1" 200 -
+2026-07-02 18:06:26,653 -INFO -Loading vectorestore for context
+2026-07-02 18:06:26,654 -INFO -Loading embedding model...
+2026-07-02 18:06:26,656 -INFO -Use pytorch device_name: cpu
+2026-07-02 18:06:26,656 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 18:06:31,239 -ERROR -failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10
+2026-07-02 18:06:31,239 -ERROR -failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11
+2026-07-02 18:06:31,240 -ERROR -failed to make QA chain | Error: failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11File: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 30
+2026-07-02 18:06:31,242 -INFO -127.0.0.1 - - [02/Jul/2026 18:06:31] "POST / HTTP/1.1" 200 -
+2026-07-02 18:35:06,774 -INFO -127.0.0.1 - - [02/Jul/2026 18:35:06] "GET / HTTP/1.1" 200 -
+2026-07-02 18:35:08,798 -INFO -127.0.0.1 - - [02/Jul/2026 18:35:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-02 18:35:20,022 -INFO -Loading vectorestore for context
+2026-07-02 18:35:20,024 -INFO -Loading embedding model...
+2026-07-02 18:35:20,074 -INFO -Use pytorch device_name: cpu
+2026-07-02 18:35:20,074 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 18:35:23,617 -INFO -Loading vectorestore for context
+2026-07-02 18:35:23,618 -INFO -Loading embedding model...
+2026-07-02 18:35:23,624 -INFO -Use pytorch device_name: cpu
+2026-07-02 18:35:23,625 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 18:35:25,752 -ERROR -failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10
+2026-07-02 18:35:25,753 -ERROR -failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11
+2026-07-02 18:35:25,753 -ERROR -failed to make QA chain | Error: failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11File: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 30
+2026-07-02 18:35:25,758 -INFO -127.0.0.1 - - [02/Jul/2026 18:35:25] "POST / HTTP/1.1" 200 -
+2026-07-02 18:35:28,617 -ERROR -failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10
+2026-07-02 18:35:28,617 -ERROR -failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11
+2026-07-02 18:35:28,617 -ERROR -failed to make QA chain | Error: failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11File: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 30
+2026-07-02 18:35:28,618 -INFO -127.0.0.1 - - [02/Jul/2026 18:35:28] "POST / HTTP/1.1" 200 -
+2026-07-02 18:36:52,014 -INFO -Loading vectorestore for context
+2026-07-02 18:36:52,014 -INFO -Loading embedding model...
+2026-07-02 18:36:52,025 -INFO -Use pytorch device_name: cpu
+2026-07-02 18:36:52,025 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 18:36:55,045 -INFO -Loading vectorestore for context
+2026-07-02 18:36:55,054 -INFO -Loading embedding model...
+2026-07-02 18:36:55,059 -INFO -Use pytorch device_name: cpu
+2026-07-02 18:36:55,059 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 18:36:56,440 -ERROR -failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10
+2026-07-02 18:36:56,440 -ERROR -failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11
+2026-07-02 18:36:56,440 -ERROR -failed to make QA chain | Error: failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11File: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 30
+2026-07-02 18:36:56,441 -INFO -127.0.0.1 - - [02/Jul/2026 18:36:56] "POST / HTTP/1.1" 200 -
+2026-07-02 18:36:59,460 -ERROR -failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10
+2026-07-02 18:36:59,460 -ERROR -failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11
+2026-07-02 18:36:59,460 -ERROR -failed to make QA chain | Error: failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11File: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 30
+2026-07-02 18:36:59,461 -INFO -127.0.0.1 - - [02/Jul/2026 18:36:59] "POST / HTTP/1.1" 200 -
+2026-07-02 18:37:12,024 -INFO -Loading vectorestore for context
+2026-07-02 18:37:12,025 -INFO -Loading embedding model...
+2026-07-02 18:37:12,027 -INFO -Use pytorch device_name: cpu
+2026-07-02 18:37:12,027 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 18:37:16,554 -ERROR -failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10
+2026-07-02 18:37:16,555 -ERROR -failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11
+2026-07-02 18:37:16,555 -ERROR -failed to make QA chain | Error: failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11File: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 30
+2026-07-02 18:37:16,556 -INFO -127.0.0.1 - - [02/Jul/2026 18:37:16] "POST / HTTP/1.1" 200 -
+2026-07-02 18:39:07,035 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 18:39:07,035 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 18:44:23,585 -INFO -127.0.0.1 - - [02/Jul/2026 18:44:23] "GET / HTTP/1.1" 200 -
+2026-07-02 18:44:24,270 -INFO -127.0.0.1 - - [02/Jul/2026 18:44:24] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-02 18:44:43,964 -INFO -Loading vectorestore for context
+2026-07-02 18:44:43,964 -INFO -Loading embedding model...
+2026-07-02 18:44:51,312 -INFO -Use pytorch device_name: cpu
+2026-07-02 18:44:51,312 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 18:44:56,094 -INFO -HuggingFace embedding model load successfully
+2026-07-02 18:44:56,098 -INFO -Loading existing vector store
+2026-07-02 18:44:56,103 -INFO -Loading faiss with AVX2 support.
+2026-07-02 18:44:56,103 -INFO -Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-07-02 18:44:56,103 -INFO -Loading faiss.
+2026-07-02 18:44:56,230 -INFO -Successfully loaded faiss.
+2026-07-02 18:44:56,367 -INFO -loading llm from groq
+2026-07-02 18:44:58,253 -INFO -loaded llm successfully from groq
+2026-07-02 18:44:58,254 -INFO -Successfully created the QA chain
+2026-07-02 18:44:59,015 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-02 18:44:59,067 -INFO -127.0.0.1 - - [02/Jul/2026 18:44:59] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-07-02 18:44:59,087 -INFO -127.0.0.1 - - [02/Jul/2026 18:44:59] "GET / HTTP/1.1" 200 -
+2026-07-02 18:45:13,908 -INFO -127.0.0.1 - - [02/Jul/2026 18:45:13] "[32mGET /clear HTTP/1.1[0m" 302 -
+2026-07-02 18:45:13,918 -INFO -127.0.0.1 - - [02/Jul/2026 18:45:13] "GET / HTTP/1.1" 200 -
+2026-07-02 18:45:17,588 -INFO -Loading vectorestore for context
+2026-07-02 18:45:17,588 -INFO -Loading embedding model...
+2026-07-02 18:45:17,590 -INFO -Use pytorch device_name: cpu
+2026-07-02 18:45:17,591 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 18:45:22,099 -INFO -HuggingFace embedding model load successfully
+2026-07-02 18:45:22,100 -INFO -Loading existing vector store
+2026-07-02 18:45:22,212 -INFO -loading llm from groq
+2026-07-02 18:45:23,303 -INFO -loaded llm successfully from groq
+2026-07-02 18:45:23,304 -INFO -Successfully created the QA chain
+2026-07-02 18:45:24,040 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-02 18:45:24,049 -INFO -127.0.0.1 - - [02/Jul/2026 18:45:24] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-07-02 18:45:24,066 -INFO -127.0.0.1 - - [02/Jul/2026 18:45:24] "GET / HTTP/1.1" 200 -
+2026-07-02 18:56:45,867 -INFO -Loading vectorestore for context
+2026-07-02 18:56:45,869 -INFO -Loading embedding model...
+2026-07-02 18:56:45,874 -INFO -Use pytorch device_name: cpu
+2026-07-02 18:56:45,874 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 18:56:50,318 -INFO -HuggingFace embedding model load successfully
+2026-07-02 18:56:50,319 -INFO -Loading existing vector store
+2026-07-02 18:56:50,411 -INFO -loading llm from groq
+2026-07-02 18:56:51,344 -INFO -loaded llm successfully from groq
+2026-07-02 18:56:51,345 -INFO -Successfully created the QA chain
+2026-07-02 18:56:51,836 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-02 18:56:51,845 -INFO -127.0.0.1 - - [02/Jul/2026 18:56:51] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-07-02 18:56:51,862 -INFO -127.0.0.1 - - [02/Jul/2026 18:56:51] "GET / HTTP/1.1" 200 -
+2026-07-02 19:17:56,783 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 19:17:56,784 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 19:18:28,934 -INFO -127.0.0.1 - - [02/Jul/2026 19:18:28] "GET / HTTP/1.1" 200 -
+2026-07-02 19:46:02,695 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 19:46:02,696 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 19:46:36,960 -INFO -127.0.0.1 - - [02/Jul/2026 19:46:36] "GET / HTTP/1.1" 200 -
+2026-07-02 19:48:14,558 -INFO -127.0.0.1 - - [02/Jul/2026 19:48:14] "GET / HTTP/1.1" 200 -
+2026-07-02 19:48:15,852 -INFO -127.0.0.1 - - [02/Jul/2026 19:48:15] "GET / HTTP/1.1" 200 -
+2026-07-02 19:48:16,221 -INFO -127.0.0.1 - - [02/Jul/2026 19:48:16] "GET / HTTP/1.1" 200 -
+2026-07-02 19:48:16,814 -INFO -127.0.0.1 - - [02/Jul/2026 19:48:16] "GET / HTTP/1.1" 200 -
+2026-07-02 19:49:29,254 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 19:49:29,254 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 19:50:06,343 -ERROR -Exception on / [GET]
+Traceback (most recent call last):
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\jasmi\Desktop\lastmodel\app\application.py", line 54, in index
+    return render_template("index.html",messages=session.get("messages",[]))
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\flask\templating.py", line 150, in render_template
+    template = app.jinja_env.get_or_select_template(template_name_or_list)
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\jinja2\environment.py", line 1087, in get_or_select_template
+    return self.get_template(template_name_or_list, parent, globals)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\jinja2\environment.py", line 1016, in get_template
+    return self._load_template(name, globals)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\jinja2\environment.py", line 975, in _load_template
+    template = self.loader.load(self, name, self.make_globals(globals))
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\jinja2\loaders.py", line 126, in load
+    source, filename, uptodate = self.get_source(environment, name)
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\flask\templating.py", line 66, in get_source
+    return self._get_source_fast(environment, template)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\jasmi\Desktop\lastmodel\jas\Lib\site-packages\flask\templating.py", line 100, in _get_source_fast
+    raise TemplateNotFound(template)
+jinja2.exceptions.TemplateNotFound: index.html
+2026-07-02 19:50:06,410 -INFO -127.0.0.1 - - [02/Jul/2026 19:50:06] "[35m[1mGET / HTTP/1.1[0m" 500 -
+2026-07-02 19:57:37,352 -INFO -127.0.0.1 - - [02/Jul/2026 19:57:37] "GET / HTTP/1.1" 200 -
+2026-07-02 19:57:46,672 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 19:57:46,672 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 19:58:17,799 -INFO -127.0.0.1 - - [02/Jul/2026 19:58:17] "GET / HTTP/1.1" 200 -
+2026-07-02 20:13:00,633 -INFO -127.0.0.1 - - [02/Jul/2026 20:13:00] "GET / HTTP/1.1" 200 -
+2026-07-02 20:27:46,732 -INFO -127.0.0.1 - - [02/Jul/2026 20:27:46] "GET / HTTP/1.1" 200 -
+2026-07-02 20:27:53,096 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 20:27:53,096 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 20:30:04,375 -INFO -127.0.0.1 - - [02/Jul/2026 20:30:04] "GET / HTTP/1.1" 200 -
+2026-07-02 20:30:04,421 -INFO -127.0.0.1 - - [02/Jul/2026 20:30:04] "GET / HTTP/1.1" 200 -
+2026-07-02 20:31:35,263 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 20:31:35,264 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 20:31:41,467 -INFO -127.0.0.1 - - [02/Jul/2026 20:31:41] "GET / HTTP/1.1" 200 -
+2026-07-02 20:35:26,582 -INFO -127.0.0.1 - - [02/Jul/2026 20:35:26] "GET / HTTP/1.1" 200 -
+2026-07-02 21:02:48,840 -INFO -127.0.0.1 - - [02/Jul/2026 21:02:48] "GET / HTTP/1.1" 200 -
+2026-07-02 21:02:52,028 -INFO -127.0.0.1 - - [02/Jul/2026 21:02:52] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-02 21:10:47,957 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 21:10:47,958 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 21:10:55,010 -INFO -127.0.0.1 - - [02/Jul/2026 21:10:55] "GET / HTTP/1.1" 200 -
+2026-07-02 21:23:05,381 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 21:23:05,382 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 21:24:22,198 -INFO -127.0.0.1 - - [02/Jul/2026 21:24:22] "GET / HTTP/1.1" 200 -
+2026-07-02 21:24:22,901 -INFO -127.0.0.1 - - [02/Jul/2026 21:24:22] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-02 21:24:34,520 -INFO -Loading vectorestore for context
+2026-07-02 21:24:34,520 -INFO -Loading embedding model...
+2026-07-02 21:24:57,537 -INFO -Use pytorch device_name: cpu
+2026-07-02 21:24:57,539 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 21:25:04,204 -INFO -HuggingFace embedding model load successfully
+2026-07-02 21:25:04,204 -INFO -Loading existing vector store
+2026-07-02 21:25:04,239 -INFO -Loading faiss with AVX2 support.
+2026-07-02 21:25:04,240 -INFO -Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-07-02 21:25:04,240 -INFO -Loading faiss.
+2026-07-02 21:25:04,967 -INFO -Successfully loaded faiss.
+2026-07-02 21:25:05,523 -INFO -loading llm from groq
+2026-07-02 21:25:08,937 -INFO -loaded llm successfully from groq
+2026-07-02 21:25:08,941 -INFO -Successfully created the QA chain
+2026-07-02 21:25:09,675 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-02 21:25:09,703 -INFO -127.0.0.1 - - [02/Jul/2026 21:25:09] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-07-02 21:25:09,746 -INFO -127.0.0.1 - - [02/Jul/2026 21:25:09] "GET / HTTP/1.1" 200 -
+2026-07-02 21:25:47,855 -INFO -Loading vectorestore for context
+2026-07-02 21:25:47,855 -INFO -Loading embedding model...
+2026-07-02 21:25:47,857 -INFO -Use pytorch device_name: cpu
+2026-07-02 21:25:47,858 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 21:25:53,701 -INFO -HuggingFace embedding model load successfully
+2026-07-02 21:25:53,702 -INFO -Loading existing vector store
+2026-07-02 21:25:53,777 -INFO -loading llm from groq
+2026-07-02 21:25:54,613 -INFO -loaded llm successfully from groq
+2026-07-02 21:25:54,614 -INFO -Successfully created the QA chain
+2026-07-02 21:25:55,095 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-02 21:25:55,104 -INFO -127.0.0.1 - - [02/Jul/2026 21:25:55] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-07-02 21:25:55,113 -INFO -127.0.0.1 - - [02/Jul/2026 21:25:55] "GET / HTTP/1.1" 200 -
+2026-07-02 21:35:37,041 -INFO -127.0.0.1 - - [02/Jul/2026 21:35:36] "GET / HTTP/1.1" 200 -
+2026-07-02 21:36:09,719 -INFO -127.0.0.1 - - [02/Jul/2026 21:36:09] "GET / HTTP/1.1" 200 -
+2026-07-02 21:36:10,459 -INFO -127.0.0.1 - - [02/Jul/2026 21:36:10] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-02 21:39:42,093 -INFO -Loading vectorestore for context
+2026-07-02 21:39:42,094 -INFO -Loading embedding model...
+2026-07-02 21:39:42,166 -INFO -Use pytorch device_name: cpu
+2026-07-02 21:39:42,166 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 21:39:47,618 -INFO -HuggingFace embedding model load successfully
+2026-07-02 21:39:47,619 -INFO -Loading existing vector store
+2026-07-02 21:39:47,763 -INFO -loading llm from groq
+2026-07-02 21:39:48,631 -INFO -loaded llm successfully from groq
+2026-07-02 21:39:48,635 -INFO -Successfully created the QA chain
+2026-07-02 21:39:48,926 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-02 21:39:48,936 -INFO -127.0.0.1 - - [02/Jul/2026 21:39:48] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-07-02 21:39:48,949 -INFO -127.0.0.1 - - [02/Jul/2026 21:39:48] "GET / HTTP/1.1" 200 -
+2026-07-02 21:49:34,544 -INFO -127.0.0.1 - - [02/Jul/2026 21:49:34] "GET / HTTP/1.1" 200 -
+2026-07-02 21:49:35,279 -INFO -127.0.0.1 - - [02/Jul/2026 21:49:35] "GET / HTTP/1.1" 200 -
+2026-07-02 21:49:35,604 -INFO -127.0.0.1 - - [02/Jul/2026 21:49:35] "GET / HTTP/1.1" 200 -
+2026-07-02 21:49:36,016 -INFO -127.0.0.1 - - [02/Jul/2026 21:49:36] "GET / HTTP/1.1" 200 -
+2026-07-02 21:49:36,351 -INFO -127.0.0.1 - - [02/Jul/2026 21:49:36] "GET / HTTP/1.1" 200 -
+2026-07-02 21:49:36,585 -INFO -127.0.0.1 - - [02/Jul/2026 21:49:36] "GET / HTTP/1.1" 200 -
+2026-07-02 21:49:36,820 -INFO -127.0.0.1 - - [02/Jul/2026 21:49:36] "GET / HTTP/1.1" 200 -
+2026-07-02 21:49:37,034 -INFO -127.0.0.1 - - [02/Jul/2026 21:49:37] "GET / HTTP/1.1" 200 -
+2026-07-02 21:49:37,352 -INFO -127.0.0.1 - - [02/Jul/2026 21:49:37] "GET / HTTP/1.1" 200 -
+2026-07-02 21:49:37,637 -INFO -127.0.0.1 - - [02/Jul/2026 21:49:37] "GET / HTTP/1.1" 200 -
+2026-07-02 21:58:26,993 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 21:58:26,994 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 21:58:37,287 -INFO -127.0.0.1 - - [02/Jul/2026 21:58:37] "GET / HTTP/1.1" 200 -
+2026-07-02 21:58:41,545 -INFO -127.0.0.1 - - [02/Jul/2026 21:58:41] "[32mGET /clear HTTP/1.1[0m" 302 -
+2026-07-02 21:58:41,559 -INFO -127.0.0.1 - - [02/Jul/2026 21:58:41] "GET / HTTP/1.1" 200 -
+2026-07-02 21:58:46,358 -INFO -Loading vectorestore for context
+2026-07-02 21:58:46,358 -INFO -Loading embedding model...
+2026-07-02 21:58:49,363 -INFO -Loading vectorestore for context
+2026-07-02 21:58:49,363 -INFO -Loading embedding model...
+2026-07-02 21:59:26,803 -INFO -Use pytorch device_name: cpu
+2026-07-02 21:59:26,804 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 21:59:26,805 -INFO -Use pytorch device_name: cpu
+2026-07-02 21:59:26,805 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 21:59:36,725 -INFO -HuggingFace embedding model load successfully
+2026-07-02 21:59:36,725 -INFO -Loading existing vector store
+2026-07-02 21:59:36,747 -INFO -Loading faiss with AVX2 support.
+2026-07-02 21:59:36,748 -INFO -Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-07-02 21:59:36,748 -INFO -Loading faiss.
+2026-07-02 21:59:37,035 -ERROR -failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10
+2026-07-02 21:59:37,036 -ERROR -failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11
+2026-07-02 21:59:37,036 -ERROR -failed to make QA chain | Error: failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11File: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 30
+2026-07-02 21:59:37,037 -INFO -127.0.0.1 - - [02/Jul/2026 21:59:37] "POST / HTTP/1.1" 200 -
+2026-07-02 21:59:37,237 -INFO -Successfully loaded faiss.
+2026-07-02 21:59:37,422 -INFO -loading llm from groq
+2026-07-02 21:59:40,708 -INFO -loaded llm successfully from groq
+2026-07-02 21:59:40,709 -INFO -Successfully created the QA chain
+2026-07-02 21:59:41,179 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-02 21:59:41,205 -INFO -127.0.0.1 - - [02/Jul/2026 21:59:41] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-07-02 21:59:41,212 -INFO -127.0.0.1 - - [02/Jul/2026 21:59:41] "GET / HTTP/1.1" 200 -
+2026-07-02 22:00:12,806 -INFO -Loading vectorestore for context
+2026-07-02 22:00:12,806 -INFO -Loading embedding model...
+2026-07-02 22:00:12,808 -INFO -Use pytorch device_name: cpu
+2026-07-02 22:00:12,808 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 22:00:16,023 -INFO -Loading vectorestore for context
+2026-07-02 22:00:16,023 -INFO -Loading embedding model...
+2026-07-02 22:00:16,025 -INFO -Use pytorch device_name: cpu
+2026-07-02 22:00:16,025 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 22:00:18,006 -ERROR -failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10
+2026-07-02 22:00:18,006 -ERROR -failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11
+2026-07-02 22:00:18,007 -ERROR -failed to make QA chain | Error: failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11File: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 30
+2026-07-02 22:00:18,008 -INFO -127.0.0.1 - - [02/Jul/2026 22:00:18] "POST / HTTP/1.1" 200 -
+2026-07-02 22:00:20,682 -ERROR -failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10
+2026-07-02 22:00:20,682 -ERROR -failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11
+2026-07-02 22:00:20,682 -ERROR -failed to make QA chain | Error: failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11File: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 30
+2026-07-02 22:00:20,687 -INFO -127.0.0.1 - - [02/Jul/2026 22:00:20] "POST / HTTP/1.1" 200 -
+2026-07-02 22:01:07,192 -INFO -Loading vectorestore for context
+2026-07-02 22:01:07,192 -INFO -Loading embedding model...
+2026-07-02 22:01:07,205 -INFO -Use pytorch device_name: cpu
+2026-07-02 22:01:07,205 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 22:01:09,259 -INFO -Loading vectorestore for context
+2026-07-02 22:01:09,260 -INFO -Loading embedding model...
+2026-07-02 22:01:09,271 -INFO -Use pytorch device_name: cpu
+2026-07-02 22:01:09,271 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 22:01:11,929 -ERROR -failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10
+2026-07-02 22:01:11,956 -ERROR -failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11
+2026-07-02 22:01:11,956 -ERROR -failed to make QA chain | Error: failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11File: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 30
+2026-07-02 22:01:11,964 -INFO -127.0.0.1 - - [02/Jul/2026 22:01:11] "POST / HTTP/1.1" 200 -
+2026-07-02 22:01:14,085 -ERROR -failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10
+2026-07-02 22:01:14,085 -ERROR -failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11
+2026-07-02 22:01:14,085 -ERROR -failed to make QA chain | Error: failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11File: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 30
+2026-07-02 22:01:14,086 -INFO -127.0.0.1 - - [02/Jul/2026 22:01:14] "POST / HTTP/1.1" 200 -
+2026-07-02 22:06:15,760 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 22:06:15,766 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 22:06:45,677 -INFO -127.0.0.1 - - [02/Jul/2026 22:06:45] "GET / HTTP/1.1" 200 -
+2026-07-02 22:06:48,558 -INFO -127.0.0.1 - - [02/Jul/2026 22:06:48] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-02 22:06:58,466 -INFO -Loading vectorestore for context
+2026-07-02 22:06:58,466 -INFO -Loading embedding model...
+2026-07-02 22:07:01,984 -INFO -Loading vectorestore for context
+2026-07-02 22:07:01,984 -INFO -Loading embedding model...
+2026-07-02 22:07:41,309 -INFO -Use pytorch device_name: cpu
+2026-07-02 22:07:41,310 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 22:07:41,323 -INFO -Use pytorch device_name: cpu
+2026-07-02 22:07:41,323 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 22:07:49,980 -INFO -HuggingFace embedding model load successfully
+2026-07-02 22:07:49,980 -INFO -Loading existing vector store
+2026-07-02 22:07:49,985 -INFO -Loading faiss with AVX2 support.
+2026-07-02 22:07:49,986 -INFO -Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-07-02 22:07:49,986 -INFO -Loading faiss.
+2026-07-02 22:07:51,225 -ERROR -failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10
+2026-07-02 22:07:51,226 -ERROR -failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11
+2026-07-02 22:07:51,226 -ERROR -failed to make QA chain | Error: failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11File: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 30
+2026-07-02 22:07:51,240 -INFO -127.0.0.1 - - [02/Jul/2026 22:07:51] "POST / HTTP/1.1" 200 -
+2026-07-02 22:07:51,267 -INFO -Successfully loaded faiss.
+2026-07-02 22:07:51,663 -INFO -loading llm from groq
+2026-07-02 22:07:55,497 -INFO -loaded llm successfully from groq
+2026-07-02 22:07:55,508 -INFO -Successfully created the QA chain
+2026-07-02 22:08:14,432 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-02 22:08:14,688 -INFO -127.0.0.1 - - [02/Jul/2026 22:08:14] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-07-02 22:08:14,756 -INFO -127.0.0.1 - - [02/Jul/2026 22:08:14] "GET / HTTP/1.1" 200 -
+2026-07-02 22:47:47,247 -INFO -127.0.0.1 - - [02/Jul/2026 22:47:47] "[32mGET /clear HTTP/1.1[0m" 302 -
+2026-07-02 22:47:47,299 -INFO -127.0.0.1 - - [02/Jul/2026 22:47:47] "GET / HTTP/1.1" 200 -
+2026-07-02 22:48:17,615 -INFO -127.0.0.1 - - [02/Jul/2026 22:48:17] "GET / HTTP/1.1" 200 -
+2026-07-02 22:49:06,505 -INFO -127.0.0.1 - - [02/Jul/2026 22:49:06] "GET / HTTP/1.1" 200 -
+2026-07-02 22:49:40,566 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 22:49:40,566 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 22:50:25,984 -INFO -127.0.0.1 - - [02/Jul/2026 22:50:25] "GET / HTTP/1.1" 200 -
+2026-07-02 22:50:49,028 -INFO -127.0.0.1 - - [02/Jul/2026 22:50:49] "GET / HTTP/1.1" 200 -
+2026-07-02 22:50:58,156 -INFO -127.0.0.1 - - [02/Jul/2026 22:50:58] "GET / HTTP/1.1" 200 -
+2026-07-02 22:52:02,851 -INFO -127.0.0.1 - - [02/Jul/2026 22:52:02] "GET / HTTP/1.1" 200 -
+2026-07-02 23:03:19,660 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 23:03:19,661 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 23:03:26,222 -INFO -127.0.0.1 - - [02/Jul/2026 23:03:26] "GET / HTTP/1.1" 200 -
+2026-07-02 23:12:28,049 -INFO -127.0.0.1 - - [02/Jul/2026 23:12:28] "GET / HTTP/1.1" 200 -
+2026-07-02 23:13:17,673 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 23:13:17,673 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 23:14:29,630 -INFO -127.0.0.1 - - [02/Jul/2026 23:14:29] "GET / HTTP/1.1" 200 -
+2026-07-02 23:14:39,644 -INFO -127.0.0.1 - - [02/Jul/2026 23:14:39] "[32mGET /clear HTTP/1.1[0m" 302 -
+2026-07-02 23:14:39,660 -INFO -127.0.0.1 - - [02/Jul/2026 23:14:39] "GET / HTTP/1.1" 200 -
+2026-07-02 23:30:23,432 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 23:30:23,433 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 23:30:32,126 -INFO -127.0.0.1 - - [02/Jul/2026 23:30:32] "GET / HTTP/1.1" 200 -
+2026-07-02 23:31:15,015 -INFO -127.0.0.1 - - [02/Jul/2026 23:31:15] "[32mGET /clear HTTP/1.1[0m" 302 -
+2026-07-02 23:31:15,026 -INFO -127.0.0.1 - - [02/Jul/2026 23:31:15] "[32mGET /clear HTTP/1.1[0m" 302 -
+2026-07-02 23:31:15,042 -INFO -127.0.0.1 - - [02/Jul/2026 23:31:15] "GET / HTTP/1.1" 200 -
+2026-07-02 23:31:22,214 -INFO -127.0.0.1 - - [02/Jul/2026 23:31:22] "[32mGET /clear HTTP/1.1[0m" 302 -
+2026-07-02 23:31:22,224 -INFO -127.0.0.1 - - [02/Jul/2026 23:31:22] "GET / HTTP/1.1" 200 -
+2026-07-02 23:31:26,553 -INFO -127.0.0.1 - - [02/Jul/2026 23:31:26] "[32mGET /clear HTTP/1.1[0m" 302 -
+2026-07-02 23:31:26,561 -INFO -127.0.0.1 - - [02/Jul/2026 23:31:26] "GET / HTTP/1.1" 200 -
+2026-07-02 23:38:32,852 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 23:38:32,854 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 23:38:42,459 -INFO -127.0.0.1 - - [02/Jul/2026 23:38:42] "GET / HTTP/1.1" 200 -
+2026-07-02 23:38:43,590 -INFO -127.0.0.1 - - [02/Jul/2026 23:38:43] "GET / HTTP/1.1" 200 -
+2026-07-02 23:38:43,638 -INFO -127.0.0.1 - - [02/Jul/2026 23:38:43] "GET / HTTP/1.1" 200 -
+2026-07-02 23:38:44,239 -INFO -127.0.0.1 - - [02/Jul/2026 23:38:44] "GET / HTTP/1.1" 200 -
+2026-07-02 23:41:02,657 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-07-02 23:41:02,658 -INFO -[33mPress CTRL+C to quit[0m
+2026-07-02 23:41:06,828 -INFO -127.0.0.1 - - [02/Jul/2026 23:41:06] "GET / HTTP/1.1" 200 -
+2026-07-02 23:41:06,834 -INFO -127.0.0.1 - - [02/Jul/2026 23:41:06] "GET / HTTP/1.1" 200 -
+2026-07-02 23:42:06,445 -INFO -Loading vectorestore for context
+2026-07-02 23:42:06,446 -INFO -Loading embedding model...
+2026-07-02 23:42:07,156 -INFO -Loading vectorestore for context
+2026-07-02 23:42:07,157 -INFO -Loading embedding model...
+2026-07-02 23:42:29,976 -INFO -Use pytorch device_name: cpu
+2026-07-02 23:42:29,976 -INFO -Use pytorch device_name: cpu
+2026-07-02 23:42:29,977 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 23:42:29,977 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-07-02 23:42:36,662 -INFO -HuggingFace embedding model load successfully
+2026-07-02 23:42:36,663 -INFO -Loading existing vector store
+2026-07-02 23:42:36,673 -INFO -Loading faiss with AVX2 support.
+2026-07-02 23:42:36,674 -INFO -Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-07-02 23:42:36,674 -INFO -Loading faiss.
+2026-07-02 23:42:36,911 -ERROR -failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10
+2026-07-02 23:42:36,911 -ERROR -failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11
+2026-07-02 23:42:36,911 -ERROR -failed to make QA chain | Error: failed to load vector store | Error: failed to load embedding model | Error: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.File: C:\Users\jasmi\Desktop\lastmodel\app\components\embeddings.py | Line: 10File: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 11File: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 30
+2026-07-02 23:42:36,917 -INFO -127.0.0.1 - - [02/Jul/2026 23:42:36] "POST / HTTP/1.1" 200 -
+2026-07-02 23:42:37,036 -INFO -Successfully loaded faiss.
+2026-07-02 23:42:37,203 -INFO -loading llm from groq
+2026-07-02 23:42:40,045 -INFO -loaded llm successfully from groq
+2026-07-02 23:42:40,047 -INFO -Successfully created the QA chain
+2026-07-02 23:42:41,391 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-02 23:42:41,481 -INFO -127.0.0.1 - - [02/Jul/2026 23:42:41] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-07-02 23:42:41,538 -INFO -127.0.0.1 - - [02/Jul/2026 23:42:41] "GET / HTTP/1.1" 200 -
+2026-07-02 23:49:58,896 -INFO -127.0.0.1 - - [02/Jul/2026 23:49:58] "[32mGET /clear HTTP/1.1[0m" 302 -
+2026-07-02 23:49:58,996 -INFO -127.0.0.1 - - [02/Jul/2026 23:49:58] "GET / HTTP/1.1" 200 -

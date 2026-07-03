@@ -1,0 +1,235 @@
+2026-06-29 11:15:34,868 -INFO -making the vector
+2026-06-29 11:15:34,869 -INFO -generating your new vector store
+2026-06-29 11:15:34,869 -INFO -Loading embedding model...
+2026-06-29 11:16:01,595 -INFO -Use pytorch device_name: cpu
+2026-06-29 11:16:01,595 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-06-29 11:16:10,565 -INFO -HuggingFace embedding model load successfully
+2026-06-29 11:16:10,566 -ERROR -failed to save vector store | Error: 'function' object is not iterableFile: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 34
+2026-06-29 11:16:10,566 -INFO -vector store created
+2026-06-29 12:04:07,221 -INFO -making the vector
+2026-06-29 12:04:07,223 -INFO -generating your new vector store
+2026-06-29 12:04:07,223 -INFO -Loading embedding model...
+2026-06-29 12:04:21,789 -INFO -Use pytorch device_name: cpu
+2026-06-29 12:04:21,789 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-06-29 12:04:21,886 -WARNING -'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 47b1669a-7391-4f72-a602-81f1f5065223)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2026-06-29 12:04:21,887 -WARNING -Retrying in 1s [Retry 1/5].
+2026-06-29 12:04:22,980 -WARNING -'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: c570aca6-a00f-494a-aff0-ac302bf12b60)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2026-06-29 12:04:22,980 -WARNING -Retrying in 2s [Retry 2/5].
+2026-06-29 12:04:24,991 -WARNING -'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 8b1dde91-00e9-4bcb-92c9-ff815c053b26)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2026-06-29 12:04:24,991 -WARNING -Retrying in 4s [Retry 3/5].
+2026-06-29 12:04:29,001 -WARNING -'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 0d5a3ecc-e096-41ee-8104-968ae34e2fd3)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2026-06-29 12:04:29,001 -WARNING -Retrying in 8s [Retry 4/5].
+2026-06-29 12:04:37,093 -WARNING -'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 101fc249-1026-4eaf-9ae1-e42fe586d988)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2026-06-29 12:04:37,093 -WARNING -Retrying in 8s [Retry 5/5].
+2026-06-29 12:04:45,107 -WARNING -'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 4da5dfa8-8650-4df6-9e40-5cf86d04c40c)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./modules.json
+2026-06-29 12:04:45,118 -WARNING -'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 9287b176-833c-4ff1-ad39-0c9d1540f066)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./config_sentence_transformers.json
+2026-06-29 12:04:45,119 -WARNING -Retrying in 1s [Retry 1/5].
+2026-06-29 12:04:46,196 -WARNING -'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: a303acb8-34fd-40c0-8b2e-d41881760f4d)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./config_sentence_transformers.json
+2026-06-29 12:04:46,197 -WARNING -Retrying in 2s [Retry 2/5].
+2026-06-29 12:04:48,294 -WARNING -'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 30ae9ed8-5937-4c4f-b931-2d28f211c6c5)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./config_sentence_transformers.json
+2026-06-29 12:04:48,294 -WARNING -Retrying in 4s [Retry 3/5].
+2026-06-29 12:04:52,393 -WARNING -'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: fb91c727-e75b-42a9-a9f1-d67f036db2a9)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./config_sentence_transformers.json
+2026-06-29 12:04:52,394 -WARNING -Retrying in 8s [Retry 4/5].
+2026-06-29 12:05:00,465 -WARNING -'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 6fcd57b5-9fc4-410b-85fc-ce2e34e1e2d3)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./config_sentence_transformers.json
+2026-06-29 12:05:00,466 -WARNING -Retrying in 8s [Retry 5/5].
+2026-06-29 12:05:08,600 -WARNING -'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 62a0d4bb-a100-492f-b11d-b517dc065e49)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./config_sentence_transformers.json
+2026-06-29 12:05:08,612 -WARNING -'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 58338da1-785f-401e-9bd3-aa7795832c69)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./config_sentence_transformers.json
+2026-06-29 12:05:08,613 -WARNING -Retrying in 1s [Retry 1/5].
+2026-06-29 12:05:09,701 -WARNING -'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: 73ae02ad-37ca-46f1-935a-fd95d405051d)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./config_sentence_transformers.json
+2026-06-29 12:05:09,702 -WARNING -Retrying in 2s [Retry 2/5].
+2026-06-29 12:05:11,726 -WARNING -'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno 11001] getaddrinfo failed)"))'), '(Request ID: fda555b1-e95e-4360-b68a-6b14d3495422)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/./config_sentence_transformers.json
+2026-06-29 12:05:11,726 -WARNING -Retrying in 4s [Retry 3/5].
+2026-06-29 12:05:40,422 -WARNING -'(ProtocolError('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)), '(Request ID: 21575cd6-c615-49de-8f8b-24922423a5f4)')' thrown while requesting HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json
+2026-06-29 12:05:40,451 -WARNING -Retrying in 1s [Retry 1/5].
+2026-06-29 12:05:59,395 -INFO -HuggingFace embedding model load successfully
+2026-06-29 12:05:59,396 -ERROR -failed to save vector store | Error: 'function' object is not iterableFile: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 33
+2026-06-29 12:05:59,396 -INFO -vector store created
+2026-06-29 12:12:49,518 -INFO -making the vector
+2026-06-29 12:12:49,518 -INFO -generating your new vector store
+2026-06-29 12:12:49,518 -INFO -Loading embedding model...
+2026-06-29 12:12:52,878 -INFO -Use pytorch device_name: cpu
+2026-06-29 12:12:52,878 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-06-29 12:12:59,749 -INFO -HuggingFace embedding model load successfully
+2026-06-29 12:12:59,749 -ERROR -failed to save vector store | Error: 'function' object is not iterableFile: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 33
+2026-06-29 12:12:59,749 -INFO -vector store created
+2026-06-29 12:16:19,639 -INFO -making the vector
+2026-06-29 12:16:19,639 -INFO -Loading files from data/...
+2026-06-29 12:16:42,959 -INFO -Loaded 759 documents from data/.
+2026-06-29 12:16:42,959 -ERROR -failed to make vector store | Error: NoneFile: C:\Users\jasmi\Desktop\lastmodel\app\components\data_loader.py | Line: 14
+2026-06-29 12:17:28,002 -INFO -making the vector
+2026-06-29 12:17:28,002 -INFO -Loading files from data/...
+2026-06-29 12:17:52,112 -INFO -Loaded 759 documents from data/.
+2026-06-29 12:17:52,114 -ERROR -failed to generate text chunks | Error: cannot access local variable 'text_chunks' where it is not associated with a valueFile: C:\Users\jasmi\Desktop\lastmodel\app\components\load_pdf.py | Line: 38
+2026-06-29 12:17:52,115 -ERROR -failed to save vector store | Error: no chunks found to save | Error: NoneFile: unknown file | Line: unknown file noFile: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 30
+2026-06-29 12:17:52,115 -INFO -vector store created
+2026-06-29 12:23:36,647 -INFO -making the vector
+2026-06-29 12:23:36,647 -INFO -Loading files from data/...
+2026-06-29 12:23:58,764 -INFO -Loaded 759 documents from data/.
+2026-06-29 12:23:58,764 -ERROR -failed to generate text chunks | Error: cannot access local variable 'text_chunks' where it is not associated with a valueFile: C:\Users\jasmi\Desktop\lastmodel\app\components\load_pdf.py | Line: 38
+2026-06-29 12:23:58,765 -ERROR -failed to save vector store | Error: no chunks found to save | Error: NoneFile: unknown file | Line: unknown file noFile: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 30
+2026-06-29 12:23:58,765 -INFO -vector store created
+2026-06-29 12:33:37,531 -INFO -making the vector
+2026-06-29 12:33:37,532 -INFO -Loading PDF files from data/
+2026-06-29 12:33:59,558 -INFO -Loaded 759 documents
+2026-06-29 12:33:59,559 -INFO -Splitting documents into chunks with size 500 and overlap 50
+2026-06-29 12:33:59,876 -INFO -Created 7080 text chunks
+2026-06-29 12:33:59,877 -INFO -generating your new vector store
+2026-06-29 12:33:59,877 -INFO -Loading embedding model...
+2026-06-29 12:34:04,707 -INFO -Use pytorch device_name: cpu
+2026-06-29 12:34:04,707 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-06-29 12:34:28,644 -INFO -HuggingFace embedding model load successfully
+2026-06-29 12:40:27,389 -INFO -Loading faiss with AVX2 support.
+2026-06-29 12:40:27,389 -INFO -Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-06-29 12:40:27,389 -INFO -Loading faiss.
+2026-06-29 12:40:28,519 -INFO -Successfully loaded faiss.
+2026-06-29 12:40:28,853 -INFO -saving your vectorestore
+2026-06-29 12:40:28,952 -INFO -vector store saved successfully
+2026-06-29 12:40:28,961 -INFO -vector store created
+2026-06-29 13:07:16,490 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.149.73.223:5000
+2026-06-29 13:07:16,493 -INFO -[33mPress CTRL+C to quit[0m
+2026-06-29 13:08:31,598 -INFO -127.0.0.1 - - [29/Jun/2026 13:08:31] "GET / HTTP/1.1" 200 -
+2026-06-29 13:08:31,823 -INFO -127.0.0.1 - - [29/Jun/2026 13:08:31] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-29 13:08:46,201 -INFO -Loading embedding model...
+2026-06-29 13:08:51,158 -INFO -Loading embedding model...
+2026-06-29 13:08:51,391 -INFO -Use pytorch device_name: cpu
+2026-06-29 13:08:51,391 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-06-29 13:08:51,396 -INFO -Use pytorch device_name: cpu
+2026-06-29 13:08:51,396 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-06-29 13:08:56,751 -INFO -HuggingFace embedding model load successfully
+2026-06-29 13:08:56,751 -INFO -Loading existing vector store
+2026-06-29 13:08:56,757 -INFO -HuggingFace embedding model load successfully
+2026-06-29 13:08:56,757 -INFO -Loading existing vector store
+2026-06-29 13:08:56,759 -INFO -Loading faiss with AVX2 support.
+2026-06-29 13:08:56,759 -INFO -Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-06-29 13:08:56,759 -INFO -Loading faiss.
+2026-06-29 13:08:56,868 -INFO -Successfully loaded faiss.
+2026-06-29 13:08:57,381 -INFO -loading llm from groq
+2026-06-29 13:08:57,386 -INFO -loading llm from groq
+2026-06-29 13:09:01,237 -INFO -loaded llm successfully from groq
+2026-06-29 13:09:01,241 -ERROR -failed to make QA chain | Error: NoneFile: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 35
+2026-06-29 13:09:01,248 -INFO -loaded llm successfully from groq
+2026-06-29 13:09:01,248 -ERROR -failed to make QA chain | Error: NoneFile: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 35
+2026-06-29 13:09:01,249 -INFO -127.0.0.1 - - [29/Jun/2026 13:09:01] "POST / HTTP/1.1" 200 -
+2026-06-29 13:09:01,255 -INFO -127.0.0.1 - - [29/Jun/2026 13:09:01] "POST / HTTP/1.1" 200 -
+2026-06-29 13:11:07,376 -INFO -Loading embedding model...
+2026-06-29 13:11:07,382 -INFO -Use pytorch device_name: cpu
+2026-06-29 13:11:07,382 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-06-29 13:11:15,879 -INFO -HuggingFace embedding model load successfully
+2026-06-29 13:11:15,880 -INFO -Loading existing vector store
+2026-06-29 13:11:15,970 -INFO -loading llm from groq
+2026-06-29 13:11:16,806 -INFO -loaded llm successfully from groq
+2026-06-29 13:11:16,807 -ERROR -failed to make QA chain | Error: NoneFile: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 35
+2026-06-29 13:11:16,814 -INFO -127.0.0.1 - - [29/Jun/2026 13:11:16] "POST / HTTP/1.1" 200 -
+2026-06-29 13:11:21,958 -INFO -127.0.0.1 - - [29/Jun/2026 13:11:21] "[32mGET /clear HTTP/1.1[0m" 302 -
+2026-06-29 13:11:21,973 -INFO -127.0.0.1 - - [29/Jun/2026 13:11:21] "GET / HTTP/1.1" 200 -
+2026-06-29 13:12:11,357 -INFO -Loading embedding model...
+2026-06-29 13:12:11,359 -INFO -Use pytorch device_name: cpu
+2026-06-29 13:12:11,359 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-06-29 13:12:17,871 -INFO -HuggingFace embedding model load successfully
+2026-06-29 13:12:17,872 -INFO -Loading existing vector store
+2026-06-29 13:12:17,937 -INFO -loading llm from groq
+2026-06-29 13:12:18,754 -INFO -loaded llm successfully from groq
+2026-06-29 13:12:18,754 -ERROR -failed to make QA chain | Error: NoneFile: C:\Users\jasmi\Desktop\lastmodel\app\components\retriever.py | Line: 35
+2026-06-29 13:12:18,763 -INFO -127.0.0.1 - - [29/Jun/2026 13:12:18] "POST / HTTP/1.1" 200 -
+2026-06-29 13:14:38,656 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.149.73.223:5000
+2026-06-29 13:14:38,658 -INFO -[33mPress CTRL+C to quit[0m
+2026-06-29 13:14:58,370 -INFO -127.0.0.1 - - [29/Jun/2026 13:14:58] "GET / HTTP/1.1" 200 -
+2026-06-29 13:15:13,929 -INFO -Loading vectorestore for context
+2026-06-29 13:15:13,929 -INFO -Loading embedding model...
+2026-06-29 13:15:17,905 -INFO -Use pytorch device_name: cpu
+2026-06-29 13:15:17,905 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-06-29 13:15:23,449 -INFO -HuggingFace embedding model load successfully
+2026-06-29 13:15:23,449 -INFO -Loading existing vector store
+2026-06-29 13:15:23,452 -INFO -Loading faiss with AVX2 support.
+2026-06-29 13:15:23,452 -INFO -Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-06-29 13:15:23,452 -INFO -Loading faiss.
+2026-06-29 13:15:23,504 -INFO -Successfully loaded faiss.
+2026-06-29 13:15:23,610 -INFO -loading llm from groq
+2026-06-29 13:15:25,145 -INFO -loaded llm successfully from groq
+2026-06-29 13:15:25,146 -INFO -Successfully created the QA chain
+2026-06-29 13:15:25,470 -INFO -127.0.0.1 - - [29/Jun/2026 13:15:25] "POST / HTTP/1.1" 200 -
+2026-06-29 13:15:55,735 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.149.73.223:5000
+2026-06-29 13:15:55,736 -INFO -[33mPress CTRL+C to quit[0m
+2026-06-29 13:16:30,459 -INFO -127.0.0.1 - - [29/Jun/2026 13:16:30] "GET / HTTP/1.1" 200 -
+2026-06-29 13:16:30,590 -INFO -127.0.0.1 - - [29/Jun/2026 13:16:30] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-29 13:16:41,850 -INFO -Loading vectorestore for context
+2026-06-29 13:16:41,851 -INFO -Loading embedding model...
+2026-06-29 13:16:45,615 -INFO -Use pytorch device_name: cpu
+2026-06-29 13:16:45,615 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-06-29 13:17:00,612 -INFO -HuggingFace embedding model load successfully
+2026-06-29 13:17:00,613 -INFO -Loading existing vector store
+2026-06-29 13:17:00,615 -INFO -Loading faiss with AVX2 support.
+2026-06-29 13:17:00,616 -INFO -Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-06-29 13:17:00,616 -INFO -Loading faiss.
+2026-06-29 13:17:00,655 -INFO -Successfully loaded faiss.
+2026-06-29 13:17:00,728 -INFO -loading llm from groq
+2026-06-29 13:17:01,828 -INFO -loaded llm successfully from groq
+2026-06-29 13:17:01,829 -INFO -Successfully created the QA chain
+2026-06-29 13:17:02,467 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-29 13:17:02,491 -INFO -127.0.0.1 - - [29/Jun/2026 13:17:02] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-06-29 13:17:02,503 -INFO -127.0.0.1 - - [29/Jun/2026 13:17:02] "GET / HTTP/1.1" 200 -
+2026-06-29 21:39:31,476 -INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.196:5000
+2026-06-29 21:39:31,477 -INFO -[33mPress CTRL+C to quit[0m
+2026-06-29 21:41:13,888 -INFO -127.0.0.1 - - [29/Jun/2026 21:41:13] "GET / HTTP/1.1" 200 -
+2026-06-29 21:41:14,180 -INFO -127.0.0.1 - - [29/Jun/2026 21:41:14] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-29 21:41:32,872 -INFO -Loading vectorestore for context
+2026-06-29 21:41:32,873 -INFO -Loading embedding model...
+2026-06-29 21:41:59,524 -INFO -Use pytorch device_name: cpu
+2026-06-29 21:41:59,524 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-06-29 21:42:05,303 -INFO -HuggingFace embedding model load successfully
+2026-06-29 21:42:05,303 -INFO -Loading existing vector store
+2026-06-29 21:42:05,330 -INFO -Loading faiss with AVX2 support.
+2026-06-29 21:42:05,330 -INFO -Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+2026-06-29 21:42:05,330 -INFO -Loading faiss.
+2026-06-29 21:42:05,849 -INFO -Successfully loaded faiss.
+2026-06-29 21:42:06,035 -INFO -loading llm from groq
+2026-06-29 21:42:08,977 -INFO -loaded llm successfully from groq
+2026-06-29 21:42:08,980 -INFO -Successfully created the QA chain
+2026-06-29 21:42:09,575 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-29 21:42:09,606 -INFO -127.0.0.1 - - [29/Jun/2026 21:42:09] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-06-29 21:42:09,619 -INFO -127.0.0.1 - - [29/Jun/2026 21:42:09] "GET / HTTP/1.1" 200 -
+2026-06-29 21:42:44,647 -INFO -127.0.0.1 - - [29/Jun/2026 21:42:44] "[32mGET /clear HTTP/1.1[0m" 302 -
+2026-06-29 21:42:44,657 -INFO -127.0.0.1 - - [29/Jun/2026 21:42:44] "GET / HTTP/1.1" 200 -
+2026-06-29 21:43:08,649 -INFO -Loading vectorestore for context
+2026-06-29 21:43:08,649 -INFO -Loading embedding model...
+2026-06-29 21:43:08,651 -INFO -Use pytorch device_name: cpu
+2026-06-29 21:43:08,651 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-06-29 21:43:13,680 -INFO -HuggingFace embedding model load successfully
+2026-06-29 21:43:13,681 -INFO -Loading existing vector store
+2026-06-29 21:43:13,752 -INFO -loading llm from groq
+2026-06-29 21:43:14,552 -INFO -loaded llm successfully from groq
+2026-06-29 21:43:14,553 -INFO -Successfully created the QA chain
+2026-06-29 21:43:14,854 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-29 21:43:14,863 -INFO -127.0.0.1 - - [29/Jun/2026 21:43:14] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-06-29 21:43:14,871 -INFO -127.0.0.1 - - [29/Jun/2026 21:43:14] "GET / HTTP/1.1" 200 -
+2026-06-29 21:43:31,884 -INFO -Loading vectorestore for context
+2026-06-29 21:43:31,884 -INFO -Loading embedding model...
+2026-06-29 21:43:31,886 -INFO -Use pytorch device_name: cpu
+2026-06-29 21:43:31,886 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-06-29 21:43:37,026 -INFO -HuggingFace embedding model load successfully
+2026-06-29 21:43:37,026 -INFO -Loading existing vector store
+2026-06-29 21:43:37,099 -INFO -loading llm from groq
+2026-06-29 21:43:37,957 -INFO -loaded llm successfully from groq
+2026-06-29 21:43:37,957 -INFO -Successfully created the QA chain
+2026-06-29 21:43:38,350 -INFO -HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-29 21:43:38,357 -INFO -127.0.0.1 - - [29/Jun/2026 21:43:38] "[32mPOST / HTTP/1.1[0m" 302 -
+2026-06-29 21:43:38,369 -INFO -127.0.0.1 - - [29/Jun/2026 21:43:38] "GET / HTTP/1.1" 200 -
+2026-06-29 21:44:02,998 -INFO -127.0.0.1 - - [29/Jun/2026 21:44:02] "[32mGET /clear HTTP/1.1[0m" 302 -
+2026-06-29 21:44:03,011 -INFO -127.0.0.1 - - [29/Jun/2026 21:44:03] "GET / HTTP/1.1" 200 -

@@ -1,0 +1,9 @@
+2026-06-28 12:26:05,445 -INFO -making the vector
+2026-06-28 12:26:05,446 -INFO -generating your new vector store
+2026-06-28 12:26:05,446 -INFO -Loading embedding model...
+2026-06-28 12:26:31,086 -INFO -Use pytorch device_name: cpu
+2026-06-28 12:26:31,086 -INFO -Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2026-06-28 12:26:38,785 -WARNING -Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2026-06-28 12:28:52,255 -INFO -HuggingFace embedding model load successfully
+2026-06-28 12:28:52,255 -ERROR -failed to save vector store | Error: 'function' object is not iterableFile: C:\Users\jasmi\Desktop\lastmodel\app\components\vector_store.py | Line: 34
+2026-06-28 12:28:52,255 -INFO -vector store created
