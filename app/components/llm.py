@@ -4,7 +4,7 @@ from app.common.logger import get_logger
 from app.common.custom_exceptions import CustomException
 
 logger= get_logger(__name__)
-def load_llm(model_name: str= "llama-3.1-8b-instant", groq_api_key:  str=GROQ_API_KEY):
+def load_llm(model_name: str= "openai/gpt-oss-120b", groq_api_key:  str=GROQ_API_KEY):
     try:
         logger.info("loading llm from groq")
 
