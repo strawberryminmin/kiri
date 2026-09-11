@@ -1,5 +1,9 @@
 import os
-GROQ_API_KEY= os.environ.get("GROQ_API_KEY")
+from dotenv import load_dotenv
+
+load_dotenv(override=True)
+
+GROQ_API_KEY= os.environ.get("GROQ_API_KEY", "").strip()
 
 DB_FAISS_PATH= "vectorstore/db_faiss"
 DATA_PATH= "data/"

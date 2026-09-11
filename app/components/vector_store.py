@@ -1,3 +1,4 @@
+from functools import lru_cache
 from langchain_community.vectorstores import FAISS
 import os
 from app.common.logger import get_logger    
@@ -6,6 +7,8 @@ from app.components.embeddings import get_embedding_model
 from app.config.config import DB_FAISS_PATH
 
 logger= get_logger(__name__)
+
+@lru_cache(maxsize=1)
 def load_vector_store():
     try:
         embedding_model= get_embedding_model()
@@ -19,6 +22,7 @@ def load_vector_store():
             )
         else:
             logger.warning("no vector store found")
+            return None
     except Exception as e:
         error_message= CustomException("failed to load vector store", e)
         logger.error(str(error_message))
@@ -34,7 +38,9 @@ def save_vector_store(text_chunks):
         logger.info("saving your vectorestore")
         db.save_local(DB_FAISS_PATH)
         logger.info("vector store saved successfully")
+        load_vector_store.cache_clear()
         return db
     except Exception as e:
         error_message= CustomException("failed to save vector store", e)
         logger.error(str(error_message))
+        return None

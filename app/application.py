@@ -1,9 +1,10 @@
+import os
+from dotenv import load_dotenv
+load_dotenv(override=True)
+
 from flask import Flask,render_template,request,session,redirect,url_for
 from app.components.retriever import create_qa_chain
-from dotenv import load_dotenv
-import os
-
-load_dotenv()
+import threading
 
 app = Flask(__name__)
 
@@ -15,6 +16,15 @@ def nl2br(value):
     return Markup(value.replace("\n","<br>\n"))
 
 app.jinja_env.filters['nl2br'] = nl2br
+
+# Warmup embeddings and vectorstore in background
+def warmup():
+    try:
+        create_qa_chain()
+    except Exception:
+        pass
+
+threading.Thread(target=warmup, daemon=True).start()
 
 @app.route("/",methods=["GET","POST"])
 def index():
@@ -33,7 +43,7 @@ def index():
             try:
                 qa_chain = create_qa_chain()
                 if qa_chain is None:
-                    raise Exception("QA CHAIN could not be created (llm or vectorstore issue)")
+                    raise Exception("QA chain could not be created. Please ensure GROQ_API_KEY is configured in your .env file and vectorstore is present.")
                 
                 response = qa_chain.invoke({"query":user_input})
 
@@ -42,7 +52,7 @@ def index():
                 messages.append({"role": "assistant", "content":result})
                 session["messages"] = messages
             except Exception as e:
-                error_msg = f"Error : {str(e)}"
+                error_msg = f"Error: {str(e)}"
 
                 return render_template(
                     "index.html",

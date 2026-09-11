@@ -12,7 +12,7 @@ Answer the following medical Question in 2-3 lines maximum using only the inform
 Context:
 {context}
 
-Quextion:
+Question:
 {question}
 
 Answer:
@@ -24,7 +24,12 @@ def set_custom_prompt():
         input_variables=["context","question"]
     )
 
+_cached_qa_chain = None
+
 def create_qa_chain():
+    global _cached_qa_chain
+    if _cached_qa_chain is not None:
+        return _cached_qa_chain
     try:
         logger.info("Loading vectorestore for context")
         db = load_vector_store()
@@ -46,6 +51,7 @@ def create_qa_chain():
         )
 
         logger.info("Successfully created the QA chain")
+        _cached_qa_chain = qa_chain
         return qa_chain
     except Exception as e:
         error_message = CustomException("failed to make QA chain",e)
